@@ -1,0 +1,39 @@
+{
+  "clientName": "Rob",
+  "companyName": "USA Wholesale Supplies",
+  "updatedDate": "12/29/2025",
+  "kpis": {
+    "totalInventoryPurchased": 328500,
+    "totalAssets": 381445.17,
+    "unrealizedProfit": 52945.17,
+    "roi": 16.12
+  },
+  "statusItems": [
+    { "label": "SSF Not Included (includes Fixing Aged Accounts)", "value": -368500, "muted": true },
+    { "label": "2 Aged Accounts Online & Working", "value": 40000 },
+    { "label": "Emerald WM Inventory Removed (Not Sold)", "value": 44846.20 },
+    { "label": "Emerald WM Inventory Removed (Sold)", "value": 83941 },
+    { "label": "Ryce WM Inventory (At WFS)", "value": 47805.90 },
+    { "label": "Swing Speed Inventory (Warehouse for Shipment)", "value": 12565 },
+    { "label": "Walmart On Hold Payment", "value": 25667.52 },
+    { "label": "Emerald Bank Accounts (Per Rob)", "value": 12000 },
+    { "label": "Ryce Bank Accounts (Per Rob)", "value": 23000 },
+    { "label": "Surrogate Store Deposits", "value": 41701.35 },
+    { "label": "Transit Inventory Tic Tac (ETA 12/30/25)", "value": 45000 },
+    { "label": "Pentel — New Vendor (ETA Jan 2026)", "value": 19800 },
+    { "label": "Swing Speed Order 2", "value": 12565 },
+    { "label": "New Brand ATT Coffee", "value": 12553.20 }
+  ],
+  "chartCategories": [
+    { "label": "Emerald WM (Not Sold)", "value": 44846, "color": "#2563eb" },
+    { "label": "Emerald WM (Sold)", "value": 83941, "color": "#3b82f6" },
+    { "label": "Ryce WM (At WFS)", "value": 47806, "color": "#7c3aed" },
+    { "label": "Swing Speed Inventory", "value": 25130, "color": "#a78bfa" },
+    { "label": "WM Payment On Hold", "value": 25668, "color": "#f59e0b" },
+    { "label": "Bank Accounts", "value": 35000, "color": "#10b981" },
+    { "label": "Surrogate Deposits", "value": 41701, "color": "#14b8a6" },
+    { "label": "Transit Inventory", "value": 45000, "color": "#06b6d4" },
+    { "label": "New Vendors & Orders", "value": 32353, "color": "#8b5cf6" },
+    { "label": "Aged Accounts", "value": 40000, "color": "#6b7280" }
+  ]
+}
